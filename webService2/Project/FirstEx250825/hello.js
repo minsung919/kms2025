@@ -1,0 +1,1 @@
+console.log("hello js this is test word");
